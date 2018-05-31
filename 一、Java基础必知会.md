@@ -1,4 +1,4 @@
-## Java基础必知会
+## Java基本编码规范
 
 IDEA注册码：<http://idea.lanyus.com/>
 ***
@@ -8,3 +8,17 @@ IDEA注册码：<http://idea.lanyus.com/>
 *  方法名：所有的方法名都应该以小写字母开头。如果方法名含有若干单词，则后面的每个单词首字母大写
 * 源文件名：源文件名必须和类名相同。当保存文件的时候，你应该使用类名作为文件名保存（切记Java是大小写敏感的），文件名的后缀为.java。（如果文件名和类名不相同则会导致编译错误）
 *  执行入口：所有的Java 程序由public static void main(String []args)方法开始执行
+***
+* 命名规范
+1.  项目名全部小写
+2.  包名全部小写
+3.  类名首字母大写，如果类名由多个单词组成，每个单词的首字母都要大写。如：public class MyFirstClass{}
+4.  变量名、方法名首字母小写，如果名称由多个单词组成，每个单词的首字母都要大写。如：
+```
+int index=0;
+public void toString(){}
+```
+5.  常量名全部大写。如：
+```
+public static final String GAME_COLOR="RED";
+```
