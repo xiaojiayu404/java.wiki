@@ -71,13 +71,11 @@ __粗体__
 Inline:
 [谷歌](https://www.google.com) 
 
-2. 图片链接
+2. 显式链接:使用尖括号<>包含住一段地址或者邮箱
 ```
- ![][google_url]
- [google_url]:http://www.google.rw/images/srpr/logo4w.png
+ 谷歌:<http://www.google.com>
 ```  
 
 > 效果
 
-![][google_url]
-[google_url]:http://www.google.rw/images/srpr/logo4w.png
+谷歌:<http://www.google.com>
