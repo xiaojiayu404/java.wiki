@@ -50,7 +50,26 @@ public class HelloWorld {
     __粗体__
 
 > 效果
+
 *斜体*
 **粗体**
 _斜体_
 __粗体__
+
+* 链接
+> 用法：
+
+1. 文字链接
+```
+ Inline:
+ [谷歌](https://www.google.com) 
+
+ Reference: 
+ [谷歌][google_url]
+ [google_url]:https://www.google.com
+```
+
+> 效果
+
+Inline:
+[谷歌](https://www.google.com) 
