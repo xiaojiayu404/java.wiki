@@ -64,12 +64,20 @@ __粗体__
  Inline:
  [谷歌](https://www.google.com) 
 
- Reference: 
- [谷歌][google_url]
- [google_url]:https://www.google.com
 ```
 
 > 效果
 
 Inline:
 [谷歌](https://www.google.com) 
+
+2. 图片链接
+```
+ ![][google_url]
+ [google_url]:http://www.google.rw/images/srpr/logo4w.png
+```  
+
+> 效果
+
+![][google_url]
+[google_url]:http://www.google.rw/images/srpr/logo4w.png
