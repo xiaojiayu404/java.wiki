@@ -30,7 +30,22 @@ public class MyStatic {
     }
 }
 ```
+1. 普通(非静态)方法中，则可以直接访问同类的非静态变量和静态变量
+```java
+public class MyStatic {
+    int a=100;
+    static int b=300;
+    public void  hobby(){
+        System.out.println("b="+b);
+        System.out.println("a="+a);
+    }
 
+    public static void main(String[] args){
+        MyStatic demo=new MyStatic();
+        demo.hobby();
+
+    }
+```
 > 当方法内有了跟成员变量相同的变量名时，如何使用成员变量呢？
 ```
 this关键字解决了这一问题：
