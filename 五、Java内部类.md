@@ -20,12 +20,14 @@ public class inner {
     {
         name="qinjsh";
     }
+
 //内部类
     public class inner2{
         public void print(){
             System.out.println("my name is "+name);
         }
     }
+
     public static void main(String[] args){
         //创建外部内对象
         inner demo = new inner();
@@ -34,5 +36,6 @@ public class inner {
         //调用内部类中的方法
         demo2.print();
     }
+
 }
 ```
