@@ -14,6 +14,23 @@
 类  名.变量(或者方法名)
 对象名.变量(或者方法名)
 ```
+* 静态变量或者静态方法需要注意的点：
+1. 静态方法中可以直接调用同类中的静态成员，但不能直接调用非静态成员。main()方法就是常用的静态方法
+```java
+public class MyStatic {
+    int a=100;
+    static int b=200;
+    public static void main(String[] args){
+        //在静态方法中，可以直接调用静态变量或静态方法,当然可以使用MyStatic.b方式
+        System.out.println("b="+b);
+        //静态方法中，调用非静态变量或者非静态方法，必须使用对象调用
+        MyStatic demo=new MyStatic();
+        System.out.println("a="+demo.a);
+
+    }
+}
+```
+
 > 当方法内有了跟成员变量相同的变量名时，如何使用成员变量呢？
 ```
 this关键字解决了这一问题：
