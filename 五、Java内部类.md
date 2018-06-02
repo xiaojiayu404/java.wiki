@@ -23,8 +23,12 @@ public class inner {
 
 //内部类
     public class inner2{
+        String name="xiaojiayu";
         public void print(){
-            System.out.println("my name is "+name);
+            //访问外部类中变量
+            System.out.println(" 外部类的name是:"+inner.this.name);
+            //访问内部类中变量
+            System.out.println(" 内部类的name是:"+name);
         }
     }
 
