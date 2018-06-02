@@ -25,7 +25,7 @@ public class inner {
     public class inner2{
         String name="xiaojiayu";
         public void print(){
-            //访问外部类中变量
+            //访问外部类中变量 需要用外部类名.this
             System.out.println(" 外部类的name是:"+inner.this.name);
             //访问内部类中变量
             System.out.println(" 内部类的name是:"+name);
