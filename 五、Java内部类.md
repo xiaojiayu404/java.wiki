@@ -14,26 +14,25 @@
 ```
 > 内部类示例
 ```java
-//外部类HelloWorld
-public class HelloWorld {
-    
-    // 内部类Inner，类Inner在类HelloWorld的内部
-    public class Inner {
-        
-		// 内部类的方法
-		public void show() {
-			System.out.println("welcome to beijin!");
-		}
-	}
-    
-	public static void main(String[] args) {
-        
-        // 创建外部类对象
-		HelloWorld hello = new HelloWorld();
-        // 创建内部类对象
-		Inner i = hello.new Inner();
-        // 调用内部类对象的方法
-		i.show();
-	}
+//外部类
+public class inner {
+    private String name;
+    {
+        name="qinjsh";
+    }
+//内部类
+    public class inner2{
+        public void print(){
+            System.out.println("my name is "+name);
+        }
+    }
+    public static void main(String[] args){
+        //创建外部内对象
+        inner demo = new inner();
+        //创建内部类对象
+        inner2 demo2 = demo.new inner2();
+        //调用内部类中的方法
+        demo2.print();
+    }
 }
 ```
