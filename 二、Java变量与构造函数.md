@@ -30,7 +30,7 @@ public class MyStatic {
     }
 }
 ```
-1. 普通(非静态)方法中，则可以直接访问同类的非静态变量和静态变量
+2. 普通(非静态)方法中，则可以直接访问同类的非静态变量和静态变量
 ```java
 public class MyStatic {
     int a=100;
